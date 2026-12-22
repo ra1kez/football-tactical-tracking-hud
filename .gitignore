@@ -9,7 +9,6 @@ venv/
 .ipynb_checkpoints/
 outputs/
 *.log
-assets/*.mp4
 assets/*.mov
 assets/*.avi
 assets/*.mkv
