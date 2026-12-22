@@ -23,9 +23,21 @@ Python 3.13+ is the intended environment.
 
 Windows PowerShell activation: .venv\Scripts\Activate.ps1
 
+## Input videos
+
+Place your input footage in the `assets/` directory before running the examples below. The repository currently includes the two visualisation images, but not the source MP4 files.
+
+Expected video paths:
+- `assets/ramsey_tracked.mp4`
+- `assets/auba_tracked.mp4`
+
 ## Run
 
     python src/tracking_pipeline.py --input assets/ramsey_tracked.mp4 --output outputs/ramsey_hud.mp4 --kit-mode dark_vs_white
+
+For the red-vs-blue footage:
+
+    python src/tracking_pipeline.py --input assets/auba_tracked.mp4 --output outputs/auba_hud.mp4 --kit-mode red_vs_blue
 
 Supported kit modes: dark_vs_white and red_vs_blue. HSV thresholds are heuristics and should be tuned for the actual footage.
 
@@ -39,14 +51,13 @@ Supported kit modes: dark_vs_white and red_vs_blue. HSV thresholds are heuristic
 
 ## Demo assets
 
-Add the exported screenshots to activate these previews:
-- assets/ramsey_v2_grid.jpg — dark vs white kits
-- assets/auba_v2_grid.jpg — red vs blue kits
+### Dark vs white kits
 
-<!-- Uncomment after uploading:
 ![Dark vs white example](assets/ramsey_v2_grid.jpg)
+
+### Red vs blue kits
+
 ![Red vs blue example](assets/auba_v2_grid.jpg)
--->
 
 ## Limitations
 
