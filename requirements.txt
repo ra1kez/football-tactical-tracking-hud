@@ -1,0 +1,7 @@
+supervision
+scikit-learn
+inference-sdk
+opencv-python
+numpy
+tqdm
+git+https://github.com/roboflow/sports.git
