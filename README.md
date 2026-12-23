@@ -2,6 +2,12 @@
 
 A computer-vision pipeline for football footage combining hosted player/ball detection, persistent tracking, kit-colour grouping, pitch-plane projection, defensive-shape measurements, and a broadcast-style overlay.
 
+## Technical Report / Slide Deck
+
+[Automated Football Tactical Tracking — Technical Slide Deck](docs/Automated_Football_Tactical_Tracking.pdf)
+
+9-slide engineering portfolio deck covering the 5-stage broadcast CV pipeline, HSV team-locking, homography caching, EMA smoothing, benchmarking, and visual validation.
+
 ## Pipeline
 
 Video frames → Roboflow player/ball inference → Supervision ByteTrack → HSV kit classification + per-track majority vote → pitch keypoints → homography → pitch coordinates → smoothed metrics → HUD video.
